@@ -1,0 +1,176 @@
+.about{
+  background: transparent;
+}
+.section-kicker {
+  background: rgba(236, 169, 12, 0.253) !important;
+  color: white !important;
+}
+
+.section-title {
+  background: linear-gradient(
+  135deg,
+  #fff8d6 0%,
+  #ffeaa7 20%,
+  #ffd966 40%,
+  #ffc94d 60%,
+  #ffe082 80%,
+  #fff6d5 100%
+);
+
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+
+text-shadow:
+  0 1px 3px rgba(255, 215, 0, 0.15),
+  0 2px 8px rgba(255, 215, 0, 0.1);
+}
+
+.section-lead {
+  color: #f5ecce !important;
+  text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+.about__layout {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 34px;
+  align-items: center;
+}
+
+.about__card {
+  padding: 34px;
+  border-radius: var(--radius-xl);
+  background: #364B2C !important;
+  border: 2px solid goldenrod !important;
+}
+
+.about__card h3 {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  background: linear-gradient(
+  135deg,
+  #fff8d6 0%,
+  #ffeaa7 20%,
+  #ffd966 40%,
+  #ffc94d 60%,
+  #ffe082 80%,
+  #fff6d5 100%
+);
+
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+
+text-shadow:
+  0 1px 3px rgba(255, 215, 0, 0.15),
+  0 2px 8px rgba(255, 215, 0, 0.1);
+}
+
+.about__card p {
+  margin: 0 0 16px;
+  line-height: 1.95;
+  color: #f0d799;
+}
+
+.about__points {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.about__point {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 15px 16px;
+  border-radius: 18px;
+  background: rgba(75, 122, 77, 0.07);
+  border: 1px solid rgba(75, 122, 77, 0.08);
+  font-weight: 700;
+  color:  #f9db6f;
+}
+
+.about__tick {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--green), var(--green-dark));
+  color: #fff;
+}
+
+.about__tick svg {
+  width: 14px;
+  height: 14px;
+}
+
+.about__visual {
+  min-width: 0;
+}
+
+.about__imageWrap {
+  position: relative;
+}
+
+.about__image {
+  width: 100%;
+  min-height: 520px;
+  object-fit: cover;
+  border-radius: 34px;
+  box-shadow: var(--shadow-lg);
+}
+
+.about__badge {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  max-width: min(340px, calc(100% - 36px));
+  padding: 18px 20px;
+  border-radius: 22px;
+  background: #364B2C !important;
+  
+}
+
+.about__badge strong {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 1rem;
+  color: #f9db6f;
+}
+
+.about__badge span {
+  display: block;
+  color: var(--muted);
+  line-height: 1.65;
+   color: #f0d799;
+}
+
+@media (max-width: 1000px) {
+  .about__layout {
+    grid-template-columns: 1fr;
+  }
+
+  .about__visual {
+    order: -1;
+  }
+}
+
+@media (max-width: 720px) {
+  .about__card {
+    padding: 26px 20px;
+  }
+
+  .about__points {
+    grid-template-columns: 1fr;
+  }
+
+  .about__image {
+    min-height: 380px;
+    border-radius: 28px;
+  }
+}
